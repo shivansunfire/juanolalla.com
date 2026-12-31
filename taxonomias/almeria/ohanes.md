@@ -1,6 +1,6 @@
 ---
 tid: 158
-permalink: plumillas/andalucia/almeria/ohanes
+permalink: plumillas/almeria/ohanes
 layout: default
 ---
 ## Plumillas de Ohanes

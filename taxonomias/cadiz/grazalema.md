@@ -1,6 +1,6 @@
 ---
 tid: 167
-permalink: plumillas/andalucia/cadiz/grazalema
+permalink: plumillas/cadiz/grazalema
 layout: default
 ---
 ## Plumillas de Grazalema

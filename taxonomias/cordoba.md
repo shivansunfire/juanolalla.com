@@ -1,6 +1,6 @@
 ---
 tid: 29
-permalink: plumillas/andalucia/cordoba
+permalink: plumillas/cordoba
 layout: default
 ---
 ## Plumillas de la provincia de Córdoba

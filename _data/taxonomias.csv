@@ -1,4 +1,5 @@
 tid,ruta,nombre,padre
+1,expo-almunecar,Oleos,
 2,plumillas/varios,Varios,
 3,plumillas/retratos,Retratos,
 4,plumillas/alpujarras,Rincones de las Alpujarras,
@@ -8,7 +9,6 @@ tid,ruta,nombre,padre
 8,plumillas/francia,Francia,
 9,plumillas/italia,Italia,
 10,plumillas/portugal,Portugal,
-11,plumillas/andalucia,Andalucía,
 12,plumillas/aragon,Aragón,
 13,plumillas/asturias,Principado de Asturias,
 14,plumillas/baleares,Islas Baleares,
@@ -24,14 +24,14 @@ tid,ruta,nombre,padre
 24,plumillas/navarra,Navarra,
 25,plumillas/pais-vasco,País Vasco,
 26,plumillas/comunidad-valenciana,Comunidad Valenciana,
-27,plumillas/andalucia/almeria,Provincia de Almería,
-28,plumillas/andalucia/cadiz,Provincia de Cádiz,
-29,plumillas/andalucia/cordoba,Provincia de Córdoba,
+27,plumillas/almeria,Provincia de Almería,
+28,plumillas/cadiz,Provincia de Cádiz,
+29,plumillas/cordoba,Provincia de Córdoba,
 30,plumillas/granada,Granada,
-31,plumillas/andalucia/huelva,Provincia de Huelva,
-32,plumillas/andalucia/jaen,Provincia de Jaén,
-33,plumillas/andalucia/malaga,Provincia de Málaga,
-34,plumillas/andalucia/sevilla,Provincia de Sevilla,
+31,plumillas/huelva,Provincia de Huelva,
+32,plumillas/jaen,Provincia de Jaén,
+33,plumillas/malaga,Provincia de Málaga,
+34,plumillas/sevilla,Provincia de Sevilla,
 35,plumillas/aragon/huesca,Provincia de Huesca,12
 36,plumillas/aragon/huesca/huesca,Huesca,35
 37,plumillas/aragon/huesca/larrede,Lárrede,35
@@ -40,7 +40,7 @@ tid,ruta,nombre,padre
 40,plumillas/aragon/teruel/teruel,Teruel,39
 41,plumillas/aragon/teruel/olalla,Olalla,39
 42,plumillas/aragon/teruel/valderrobles,Valderrobles,39
-43,plumillas/aragon/teruel/zaragoza,Provincia de Zaragoza,12
+43,plumillas/aragon/zaragoza,Provincia de Zaragoza,12
 44,plumillas/aragon/zaragoza/zaragoza,Zaragoza,43
 45,plumillas/aragon/zaragoza/monasterio-de-piedra,Monasterio de Piedra,43
 46,plumillas/asturias/oviedo,Oviedo,13
@@ -130,7 +130,7 @@ tid,ruta,nombre,padre
 130,plumillas/castilla-la-mancha/albacete/albacete,Albacete,125
 131,plumillas/castilla-la-mancha/ciudad-real/ciudad-real,Ciudad Real,126
 132,plumillas/castilla-la-mancha/cuenca/cuenca,Cuenca,127
-133,plumillas/castilla-la-mancha/guadalajara,guadalajara,128
+133,plumillas/castilla-la-mancha/guadalajara/guadalajara,Guadalajara,128
 134,plumillas/castilla-la-mancha/toledo/toledo,Toledo,129
 135,plumillas/castilla-la-mancha/guadalajara/siguenza,Sigüenza,128
 136,plumillas/castilla-la-mancha/toledo/oropesa,Oropesa,129
@@ -151,150 +151,21 @@ tid,ruta,nombre,padre
 151,plumillas/comunidad-valenciana/valencia/valencia,Valencia,150
 152,plumillas/comunidad-valenciana/alicante,Provincia de Alicante,26
 153,plumillas/comunidad-valenciana/alicante/alicante,Alicante,152
-154,plumillas/andalucia/almeria/pulpi,Pulpí,27
+154,plumillas/almeria/pulpi,Pulpí,27
 155,plumillas/granada/alhambra,La Alhambra,30
-156,plumillas/andalucia/almeria/comarca-nijar,Níjar,27
-157,plumillas/andalucia/almeria/almeria,Almería,27
-158,plumillas/andalucia/almeria/ohanes,Ohanes,27
-159,plumillas/andalucia/almeria/fondon,Fondón,27
-160,plumillas/andalucia/almeria/alboloduy,Alboloduy,27
-161,plumillas/andalucia/almeria/bayarcal,Bayárcal,27
-162,plumillas/andalucia/almeria/velez-blanco,Vélez Blanco,27
-163,plumillas/andalucia/almeria/albanchez,Albánchez,27
-164,,,
-165,plumillas/andalucia/cadiz/cadiz,Cádiz,28
-166,plumillas/andalucia/cadiz/puerto-santa-maria,Puerto de Santa María,28
-167,plumillas/andalucia/cadiz/grazalema,Grazalema,28
-168,plumillas/andalucia/cadiz/zahara-sierra,Zahara de la Sierra,28
-169,,,
-170,plumillas/andalucia/cordoba/cordoba,Córdoba,29
-171,plumillas/andalucia/cordoba/almodovar-del-rio,Almodóvar del Río,29
-172,plumillas/andalucia/cordoba/priego,Priego de Córdoba,29
-173,,,
-174,plumillas/castilla-la-mancha/albacete/albacete,Albacete,126
-175,,,
+156,plumillas/almeria/nijar,Níjar,27
+157,plumillas/almeria/almeria,Almería,27
+158,plumillas/almeria/ohanes,Ohanes,27
+159,plumillas/almeria/fondon,Fondón,27
+160,plumillas/almeria/alboloduy,Alboloduy,27
+161,plumillas/almeria/bayarcal,Bayárcal,27
+162,plumillas/almeria/velez-blanco,Vélez Blanco,27
+163,plumillas/almeria/albanchez,Albánchez,27
+165,plumillas/cadiz/cadiz,Cádiz,28
+166,plumillas/cadiz/puerto-santa-maria,Puerto de Santa María,28
+167,plumillas/cadiz/grazalema,Grazalema,28
+168,plumillas/cadiz/zahara-sierra,Zahara de la Sierra,28
+170,plumillas/cordoba/cordoba,Córdoba,29
+171,plumillas/cordoba/almodovar-del-rio,Almodóvar del Río,29
+172,plumillas/cordoba/priego,Priego de Córdoba,29
 176,plumillas/granada/centro,Granada Centro,30
-177,,,
-178,,,
-179,,,
-180,,,
-181,,,
-182,,,
-183,,,
-184,,,
-185,,,
-186,,,
-187,,,
-188,,,
-189,,,
-190,,,
-191,,,
-192,,,
-193,,,
-194,,,
-195,,,
-196,,,
-197,,,
-198,,,
-199,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-,,,
-1,expo-almu�ecar,Oleos,

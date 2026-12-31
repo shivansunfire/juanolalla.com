@@ -1,6 +1,6 @@
 ---
 tid: 26
-permalink: plumillas/comunidad-Valenciana
+permalink: plumillas/comunidad-valenciana
 layout: default
 ---
 ## Plumillas de la Comunidad Valenciana

@@ -1,8 +1,7 @@
 ---
 tid: 156
-permalink: plumillas/andalucia/almeria/nijar
-
+permalink: plumillas/almeria/nijar
 layout: default
 ---
-## Plumillas de Almería
+## Plumillas de Níjar
 {% include taxonomy_content.html %}

@@ -1,6 +1,6 @@
 ---
 tid: 34
-permalink: plumillas/andalucia/sevilla
+permalink: plumillas/sevilla
 layout: default
 ---
 ## Plumillas de la provincia de Sevilla

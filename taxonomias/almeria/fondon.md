@@ -1,6 +1,6 @@
 ---
 tid: 159
-permalink: plumillas/andalucia/almeria/fondon
+permalink: plumillas/almeria/fondon
 layout: default
 ---
 ## Plumillas de Fondón

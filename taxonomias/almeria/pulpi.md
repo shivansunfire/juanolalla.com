@@ -1,6 +1,6 @@
 ---
 tid: 154
-permalink: plumillas/andalucia/almeria/pulpi
+permalink: plumillas/almeria/pulpi
 layout: default
 ---
 ## Plumillas de Pulpí

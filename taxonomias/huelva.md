@@ -1,6 +1,6 @@
 ---
 tid: 31
-permalink: plumillas/andalucia/huelva
+permalink: plumillas/huelva
 layout: default
 ---
 ## Plumillas de la provincia de Huelva

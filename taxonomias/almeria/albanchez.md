@@ -1,6 +1,6 @@
 ---
 tid: 163
-permalink: plumillas/andalucia/almeria/albanchez
+permalink: plumillas/almeria/albanchez
 layout: default
 ---
 ## Plumillas de Albánchez

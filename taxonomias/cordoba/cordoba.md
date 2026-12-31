@@ -1,6 +1,6 @@
 ---
 tid: 170
-permalink: plumillas/andalucia/cordoba/cordoba
+permalink: plumillas/cordoba/cordoba
 layout: default
 ---
 ## Plumillas de Córdoba

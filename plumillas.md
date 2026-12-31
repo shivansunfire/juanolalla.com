@@ -17,37 +17,37 @@ La mayor parte de mi obra está dedicada a Granada, con más de trescientas plum
 
 {% include art.html src="/images/historico/puerta_cordoba.jpg" alt="Puerta de Córdoba" %}
 
-__[Almería](/plumillas/andalucia/almeria/almeria)__
- | [Albánchez](/plumillas/andalucia/almeria/albanchez)
- | [Alboloduy](/plumillas/andalucia/almeria/alboloduy)
- | [Bayárcal](/plumillas/andalucia/almeria/bayarcal)
- | [Fondón](/plumillas/andalucia/almeria/fondon)
- | [Níjar](/plumillas/andalucia/almeria/comarca-nijar)
- | [Ohanes](/plumillas/andalucia/almeria/ohanes)
- | [Pulpí](/plumillas/andalucia/almeria/pulpi)
- | [Velez-Blanco](/plumillas/andalucia/almeria/velez-blanco)
+__[Almería](/plumillas/almeria/almeria)__
+ | [Albánchez](/plumillas/almeria/albanchez)
+ | [Alboloduy](/plumillas/almeria/alboloduy)
+ | [Bayárcal](/plumillas/almeria/bayarcal)
+ | [Fondón](/plumillas/almeria/fondon)
+ | [Níjar](/plumillas/almeria/nijar)
+ | [Ohanes](/plumillas/almeria/ohanes)
+ | [Pulpí](/plumillas/almeria/pulpi)
+ | [Velez-Blanco](/plumillas/almeria/velez-blanco)
 
-__[Cádiz](/plumillas/andalucia/cadiz/cadiz)__
+__[Cádiz](/plumillas/cadiz/cadiz)__
  | Grazalema
  | Puerto de Santa María
  | Zahara de la Sierra
 
-__[Córdoba](/plumillas/andalucia/cordoba/cordoba)__
+__[Córdoba](/plumillas/cordoba/cordoba)__
  | Almodóvar del río
  | Priego de Córdoba
 
 [__Granada__ y todos los municipios](/plumillas/granada)
 
-__[Huelva](/plumillas/andalucia/huelva/huelva)__
+__[Huelva](/plumillas/huelva)__
 
-__[Jaén](/plumillas/andalucia/jaen/jaen)__
+__[Jaén](/plumillas/jaen)__
  | Baeza
  | Baños de la encina
  | Canena
  | Segura de la Sierra
  | Úbeda
 
-__[Málaga](/plumillas/andalucia/malaga/malaga)__
+__[Málaga](/plumillas/malaga)__
  | Alhaurín de la Torre
  | Alora
  | Archez
@@ -58,7 +58,7 @@ __[Málaga](/plumillas/andalucia/malaga/malaga)__
  | Torrox
  | Velezmalaga
 
-__[Sevilla](/plumillas/andalucia/sevilla/sevilla)__
+__[Sevilla](/plumillas/sevilla)__
  | Carmona
  | Fuentes de Andalucía
 

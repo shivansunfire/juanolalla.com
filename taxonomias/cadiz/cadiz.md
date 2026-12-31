@@ -1,6 +1,6 @@
 ---
 tid: 165
-permalink: plumillas/andalucia/cadiz/cadiz
+permalink: plumillas/cadiz/cadiz
 layout: default
 ---
 ## Plumillas de Cádiz

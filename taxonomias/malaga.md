@@ -1,6 +1,6 @@
 ---
 tid: 33
-permalink: plumillas/andalucia/malaga
+permalink: plumillas/malaga
 layout: default
 ---
 ## Plumillas de la provincia de Málaga

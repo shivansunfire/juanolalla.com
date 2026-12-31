@@ -1,7 +1,6 @@
 ---
-tid: 156
-permalink: plumillas/andalucia/almeria/comarca-nijar
+permalink: plumillas/almeria/comarca-nijar
 layout: default
 ---
-## Plumillas de Níjar
-{% include taxonomy_content.html %}
+## Página de Níjar actualizada
+La taxonomía de Níjar está ahora en [su nueva ruta](/plumillas/almeria/nijar).

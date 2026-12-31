@@ -1,6 +1,6 @@
 ---
 tid: 157
-permalink: plumillas/andalucia/almeria/almeria
+permalink: plumillas/almeria/almeria
 layout: default
 ---
 ## Plumillas de Almería

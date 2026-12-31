@@ -1,6 +1,6 @@
 ---
 tid: 161
-permalink: plumillas/andalucia/almeria/bayarcal
+permalink: plumillas/almeria/bayarcal
 layout: default
 ---
 ## Plumillas de Bayárcal

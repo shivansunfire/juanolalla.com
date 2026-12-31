@@ -1,6 +1,6 @@
 ---
 tid: 162
-permalink: plumillas/andalucia/almeria/velez-blanco
+permalink: plumillas/almeria/velez-blanco
 layout: default
 ---
 ## Plumillas de Vélez Blanco
