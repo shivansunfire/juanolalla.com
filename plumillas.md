@@ -201,6 +201,6 @@ __[Alicante](/plumillas/comunidad-valenciana/alicante/alicante)__
 
 ## Pintura al óleo
 
-{% include art.html src="/images/expoalmuñecar/blanco_negro_m.jpg" alt="Desnudo en blanco y negro" %}
+{% include art.html src="/images/expo-almunecar/blanco_negro.jpg" alt="Desnudo en blanco y negro" %}
 
-[Exposición de pintura al óleo (1984)](/expo-almuñecar)
+[Exposición de pintura al óleo (1984)](/expo-almunecar)

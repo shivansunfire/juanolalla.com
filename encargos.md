@@ -9,7 +9,7 @@ __info@juanolallarodriguez.com__
 
 ## 03 agosto 2020
 
-![Monasterio de Guadalupe](/images/plumillas/guadalupe/monasterio_guadalupe_m.jpg)
+![Monasterio de Guadalupe](/images/plumillas/extremadura/caceres/guadalupe/monasterio-guadalupe.jpg)
 
 __Recibido por correo electrónico:__
 
