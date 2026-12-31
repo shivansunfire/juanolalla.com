@@ -17,7 +17,7 @@ layout: default
 ```
 Donde id, debe coincidir con el id de la obra en el archivo de datos (obras.csv).
 
-El contenido de la página de obra está implementado en `_includes/obras.html`. Los campos se toman del registro de la obra en `_data/obras.csv`. La descripción es autogenerada ya que la inmensa mayoría de las obras son plumillas con la misma estructura. No obstante, hay un campo descripcion en el csv, que de tener algún contenido será este texto el que se muestre en lugar del autogenerado.
+El contenido de la página de obra está implementado en `_includes/obra.html`. Los campos se toman del registro de la obra en `_data/obras.csv`. La descripción es autogenerada ya que la inmensa mayoría de las obras son plumillas con la misma estructura. No obstante, hay un campo descripcion en el csv, que de tener algún contenido será este texto el que se muestre en lugar del autogenerado.
 
 #### Características de la imagen
 Cada obra tiene dos imágenes, una imagen principal, de 760px máximo de ancho o de alto. Y otra de miniatura para los listados. De momento estamos usando la misma imagen para los dos casos.
