@@ -1,6 +1,7 @@
 id,titulo,tid,ruta,fecha,dimensiones,lienzo,gramaje,precio,imagen,miniatura,descripcion
 1800287,Pié de la torre de la catedral,176,plumillas/granada/centro/pie-de-la-torre,2020-08-23,"16,5 x 24","21 x 28,1",90,320,/images/plumillas/granada/centro/pie-de-la-torre.jpg,/images/plumillas/granada/centro/pie-de-la-torre.jpg,
 1748801,Vista de Cadaqués,109,plumillas/catalunya/girona/cadaques/vista-de-cadaques,2020-07-03,"18,3 x 20","23 x 32,5",160,300,/images/plumillas/catalunya/girona/cadaques/vista-de-cadaques.jpg,/images/plumillas/catalunya/girona/cadaques/vista-de-cadaques.jpg,
+1785001,Vista de Besalú,108,plumillas/catalunya/girona/besalu/vista-de-besalu,2010-08-08,"25 x 12,5","21 x 29,6",120,240,/images/plumillas/catalunya/girona/besalu/vista-de-besalu.jpg,/images/plumillas/catalunya/girona/besalu/vista-de-besalu.jpg,
 3020001,Edificio Modernista Casa Maestre,142,plumillas/murcia/cartagena/casa-maestre,2020-06-23,"22 x 18,5","29,1 x 21",160,320,/images/plumillas/murcia/cartagena/casa-maestre.jpg,/images/plumillas/murcia/cartagena/casa-maestre.jpg,
 1800286,Patio de los Arrayanes,155,plumillas/granada/alhambra/patio-arrayanes,2020-04-12,16 x 23,"21 x 28,1",90,300,/images/plumillas/granada/alhambra/patio-arrayanes.jpg,/images/plumillas/granada/alhambra/patio-arrayanes.jpg,
 1800285,Estanque en la Torre de las Damas,155,plumillas/granada/alhambra/estanque-torre-damas,2020-04-09,16 x 24,"21 x 28,1",90,300,/images/plumillas/granada/alhambra/estanque-torre-damas.jpg,/images/plumillas/granada/alhambra/estanque-torre-damas.jpg,
