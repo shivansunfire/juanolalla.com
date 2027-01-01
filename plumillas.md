@@ -40,12 +40,12 @@ __[Córdoba](/plumillas/cordoba/cordoba)__
 
 __[Huelva](/plumillas/huelva)__
 
-__[Jaén](/plumillas/jaen)__
- | Baeza
- | Baños de la encina
- | Canena
- | Segura de la Sierra
- | Úbeda
+__[Jaén](/plumillas/jaen/jaen)__
+ | [Baeza](/plumillas/jaen/baeza)
+ | [Baños de la Encina](/plumillas/jaen/banos-de-la-encina)
+ | [Canena](/plumillas/jaen/canena)
+ | [Segura de la Sierra](/plumillas/jaen/segura-de-la-sierra)
+ | [Úbeda](/plumillas/jaen/ubeda)
 
 __[Málaga](/plumillas/malaga)__
  | Alhaurín de la Torre

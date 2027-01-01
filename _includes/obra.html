@@ -9,8 +9,9 @@
     {% if obra.descripcion %}
       {{ obra.descripcion }}
     {% else %}
-      Dibujo a plumilla original firmado{% if obra.dimensiones %}, de tamaño {{ obra.dimensiones}} cm. sobre papel Guarro de {{ obra.gramaje }} gr. de {{ obra.lienzo }} cm{% endif %}.</p>
+      Dibujo a plumilla original firmado{% if obra.dimensiones %}, de tamaño {{ obra.dimensiones }} cm{% endif %}{% if obra.gramaje == "cart" %} sobre cartulina{% elsif obra.gramaje %} sobre papel Guarro de {{ obra.gramaje }} gr.{% elsif obra.lienzo %} sobre lámina{% endif %}{% if obra.lienzo %} de {{ obra.lienzo }} cm{% endif %}.
     {% endif %}
+  </p>
   {% if obra.precio %}
   <p><strong>Precio:</strong> {{ obra.precio }} €</p>
   <p><strong>Forma de pago y envío:</strong> Consulta via e-mail a info@juanolalla.com con la referencia de la obra: {{ obra.id }}.</p>
