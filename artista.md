@@ -6,7 +6,7 @@ layout: default
 
 ![Juan B. Olalla Rodríguez](/images/juan-olalla-rodriguez.jpg)
 
-Para cualquier consulta puedes escribir a __info@juanolallarodriguez.com__
+Para cualquier consulta puedes escribir a __info@juanolalla.com__
 
 ## Biografía
 

@@ -5,7 +5,7 @@ layout: default
 # Encargos, publicaciones, referencias y noticias
 
 Si estás interesado en adquirir una plumilla, encargarme algún trabajo o cualquier otra consulta, escríbeme a:
-__info@juanolallarodriguez.com__
+__info@juanolalla.com__
 
 ## 03 agosto 2020
 
