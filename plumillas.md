@@ -38,7 +38,7 @@ __[Córdoba](/plumillas/cordoba/cordoba)__
 
 [__Granada__ y todos los municipios](/plumillas/granada)
 
-__[Huelva](/plumillas/huelva)__
+__[Huelva](/plumillas/huelva/huelva/)__
 
 __[Jaén](/plumillas/jaen/jaen)__
  | [Baeza](/plumillas/jaen/baeza)

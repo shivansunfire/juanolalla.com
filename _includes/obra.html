@@ -9,7 +9,7 @@
     {% if obra.descripcion %}
       {{ obra.descripcion }}
     {% else %}
-      Dibujo a plumilla original firmado{% if obra.dimensiones %}, de tamaño {{ obra.dimensiones }} cm{% endif %}{% if obra.gramaje == "cart" %} sobre cartulina{% elsif obra.gramaje %} sobre papel Guarro de {{ obra.gramaje }} gr.{% elsif obra.lienzo %} sobre lámina{% endif %}{% if obra.lienzo %} de {{ obra.lienzo }} cm{% endif %}.
+      Dibujo a plumilla original firmado{% if obra.dimensiones %}, de tamaño {{ obra.dimensiones }} cm{% endif %}{% if obra.soporte == "cartulina" %} sobre cartulina{% elsif obra.gramaje %} sobre papel Guarro de {{ obra.gramaje }} gr.{% elsif obra.lienzo %} sobre lámina{% endif %}{% if obra.lienzo %} de {{ obra.lienzo }} cm{% endif %}.
     {% endif %}
   </p>
   {% if obra.precio %}
