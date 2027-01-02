@@ -47,16 +47,16 @@ __[Jaén](/plumillas/jaen/jaen)__
  | [Segura de la Sierra](/plumillas/jaen/segura-de-la-sierra)
  | [Úbeda](/plumillas/jaen/ubeda)
 
-__[Málaga](/plumillas/malaga)__
- | Alhaurín de la Torre
- | Alora
- | Archez
- | Benahavís
- | Comares
- | Gaucín
- | Ronda
- | Torrox
- | Velezmalaga
+__[Málaga](/plumillas/malaga/malaga)__
+ | [Alhaurín de la Torre](/plumillas/malaga/alhaurin-de-la-torre)
+ | [Álora](/plumillas/malaga/alora)
+ | [Árchez](/plumillas/malaga/archez)
+ | [Benahavís](/plumillas/malaga/benahavis)
+ | [Comares](/plumillas/malaga/comares)
+ | [Gaucín](/plumillas/malaga/gaucin)
+ | [Ronda](/plumillas/malaga/ronda)
+ | [Torrox](/plumillas/malaga/torrox)
+ | [Vélez-Málaga](/plumillas/malaga/velez-malaga)
 
 __[Sevilla](/plumillas/sevilla/sevilla)__
  | [Carmona](/plumillas/sevilla/carmona)

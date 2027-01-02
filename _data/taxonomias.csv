@@ -171,6 +171,7 @@ tid,ruta,nombre,padre
 171,plumillas/cordoba/almodovar-del-rio,Almodóvar del Río,29
 172,plumillas/cordoba/priego,Priego de Córdoba,29
 173,plumillas/sevilla/carmona,Carmona,34
+174,plumillas/malaga/malaga,Málaga,33
 175,plumillas/sevilla/fuentes-de-andalucia,Fuentes de Andalucía,34
 176,plumillas/granada/centro,Granada Centro,30
 177,plumillas/jaen/jaen,Jaén,32
@@ -179,3 +180,12 @@ tid,ruta,nombre,padre
 180,plumillas/jaen/baeza,Baeza,32
 181,plumillas/jaen/canena,Canena,32
 182,plumillas/jaen/banos-de-la-encina,Baños de la Encina,32
+183,plumillas/malaga/alhaurin-de-la-torre,Alhaurín de la Torre,33
+184,plumillas/malaga/comares,Comares,33
+185,plumillas/malaga/ronda,Ronda,33
+186,plumillas/malaga/gaucin,Gaucín,33
+187,plumillas/malaga/alora,Álora,33
+188,plumillas/malaga/benahavis,Benahavís,33
+189,plumillas/malaga/velez-malaga,Vélez-Málaga,33
+190,plumillas/malaga/archez,Árchez,33
+191,plumillas/malaga/torrox,Torrox,33
