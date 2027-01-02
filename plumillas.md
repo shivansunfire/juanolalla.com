@@ -58,9 +58,9 @@ __[Málaga](/plumillas/malaga)__
  | Torrox
  | Velezmalaga
 
-__[Sevilla](/plumillas/sevilla)__
- | Carmona
- | Fuentes de Andalucía
+__[Sevilla](/plumillas/sevilla/sevilla)__
+ | [Carmona](/plumillas/sevilla/carmona)
+ | [Fuentes de Andalucía](/plumillas/sevilla/fuentes-de-andalucia)
 
 ## Ciudades y pueblos de España
 

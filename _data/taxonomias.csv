@@ -161,6 +161,7 @@ tid,ruta,nombre,padre
 161,plumillas/almeria/bayarcal,Bayárcal,27
 162,plumillas/almeria/velez-blanco,Vélez Blanco,27
 163,plumillas/almeria/albanchez,Albánchez,27
+164,plumillas/sevilla/sevilla,Sevilla,34
 165,plumillas/cadiz/cadiz,Cádiz,28
 166,plumillas/cadiz/puerto-santa-maria,Puerto de Santa María,28
 167,plumillas/cadiz/grazalema,Grazalema,28
@@ -169,6 +170,8 @@ tid,ruta,nombre,padre
 170,plumillas/cordoba/cordoba,Córdoba,29
 171,plumillas/cordoba/almodovar-del-rio,Almodóvar del Río,29
 172,plumillas/cordoba/priego,Priego de Córdoba,29
+173,plumillas/sevilla/carmona,Carmona,34
+175,plumillas/sevilla/fuentes-de-andalucia,Fuentes de Andalucía,34
 176,plumillas/granada/centro,Granada Centro,30
 177,plumillas/jaen/jaen,Jaén,32
 178,plumillas/jaen/segura-de-la-sierra,Segura de la Sierra,32
